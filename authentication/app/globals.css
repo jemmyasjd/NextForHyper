@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-bg: #f9fafb;
+  --text-primary: #1f2937;
+  --accent-blue: #3b82f6;
+  --accent-red: #ef4444;
+}
+
+body {
+  @apply bg-gray-50 text-gray-800 font-sans antialiased min-h-screen;
+}
+
+/* Logout Button */
+.logout-btn {
+  @apply bg-red-500 text-white px-4 py-2 rounded-md hover:bg-red-600 transition-colors duration-200 text-sm font-medium;
+}
+
+/* Dashboard Page */
+.dashboard-container {
+  @apply max-w-4xl mx-auto mt-8 p-6 bg-white rounded-lg shadow-md;
+}
+
+.dashboard-title {
+  @apply text-2xl font-bold text-gray-900 mb-4;
+}
+
+.dashboard-text {
+  @apply text-gray-600 text-base;
+}
+
+/* Sign In Page */
+.signin-container {
+  @apply min-h-screen flex items-center justify-center bg-gray-100;
+}
+
+.signin-form {
+  @apply bg-white p-8 rounded-lg shadow-lg w-full max-w-md;
+}
+
+.signin-input {
+  @apply w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900 placeholder-gray-400;
+}
+
+.signin-button {
+  @apply w-full bg-blue-600 text-white p-3 rounded-md hover:bg-blue-700 transition-colors duration-200 font-medium;
+}
+
+.signin-error {
+  @apply text-red-500 text-sm mt-2 text-center;
+}
+
+/* Admin Page */
+.admin-container {
+  @apply max-w-4xl mx-auto mt-8 p-6 bg-white rounded-lg shadow-md;
+}
+
+.admin-title {
+  @apply text-2xl font-bold text-gray-900 mb-4;
+}

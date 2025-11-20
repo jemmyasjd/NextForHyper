@@ -1,0 +1,11 @@
+const Utility = require('./common'); 
+const data = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Mywicm9sZSI6ImFkbWluIiwiaWF0IjoxNzQ2ODkzMTQ2LCJleHAiOjE3NDc0OTc5NDZ9.T9oAHU_EWtUduVCtyT-SLja91ju-JTJxL3C5Kib2ac4"
+const encrypted = Utility.encrypt(data);
+console.log('Encrypted:', encrypted);
+
+
+const des = "vXzK1M+1ii0OZR4XFaZ5bBWCcK070HMHJnC9nKEXanipnLxn0mRCCJhGZ5wgcq6rwkj6PdMmeJJfOArtp4Z+5xryVd2yg9/sf1wxe75DMbI/tt6DeOpGf6eDVCkf0I6Nru8dBnS+gGNI4HzOR5iMhKFzWhE+BOPEAGynVbP6OymwnoZGrucxdHx3NcEkGR1/7UCUId1od3kEQtVnTIjcoIlpOASeKEzg5dqC7CRNhg1somipFQGcfPn0bU98Vm2uiYVN2wfyae+NkfWoBk9Poww/AnzLGKZWNkO5j5KI6AT4U5EpYo/uQkbqGmv2njuzwinzn5dOPVujkyaSUohgn9pMc6T3Tnr2Jlhi7hwHU0/YYQIAXYhSdSby6lfaDXW/5ProlYMRbbavOM2PXvhATdT7v5g+zc7bscRNBIUHoP+U8JCcy9zTmOnIWGwD/PDlUdk20MhJk2TWkZJLmpPWmQCICX+MxKMcEOfzk0UwQ1P52XalstUvyHQTfaGXGWsOAkD2sMsuudTwQI8zoRMy69Eb9/ELjEoVpeHD5sxBS01BYnaXdpKUJev/OwrmdwAjmdd4N/XnX3hcCA0VRx+pgFkoG5mtyBRzEyjhddkszfM="
+
+const decrypted = Utility.decryptPlain(des);
+console.log('Decrypted:', decrypted);
+
